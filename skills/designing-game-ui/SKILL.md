@@ -49,13 +49,13 @@ If the user wanted to go over these, show them the brief, the list and the flow,
 
 ### Picture first, then the fewest words
 
-Text on a game screen is content (dialogue, a sign, lore), a name, a verb on a button, a prompt (a glyph and a verb), a number beside its icon, or a message: one sentence on what just happened or why not, in the one place messages appear, when the player acts.
+Text on a game screen is content (dialogue, a sign, lore), a name, a verb on a button, a state ("Quest complete", "Sold out"), a prompt (a glyph and a verb), a number with its label ("HP 40", "×3"), or a message: one sentence on what just happened or why not, in the one place messages appear, when the player acts. Only content and messages are sentences. Everything else is written the way games of this genre write it, so players read it at a glance.
 
 Everything else is drawn: who and what as a face or the thing itself, how much is left as pips or slots, locked as a padlock beside what opens it, refused as the icon struck through or greyed, what goes with what as the same frame on both. When the drawing alone would be ambiguous, add the fewest words that settle it. State never rests on colour alone; pair it with a shape.
 
 ### Each fact once
 
-For each fact, pick the one place that shows it and take it out of the others. A lit medal says earned, so the word "Earned" goes. Five hearts with two empty say how much health is left, so the count goes. A prompt says what a button does, so a tip beside it doesn't say it again. This holds for words, pictures and characters' lines alike.
+For each fact, pick the one place that shows it and take it out of the others. A lit medal says earned, so the word "Earned" goes. Five hearts with two empty say how much health is left, so the count goes. A prompt says what a button does, so a tip beside it doesn't say it again. This holds for words, pictures and characters' lines alike. A label that says what a number is ("HP", "×") is part of the number, not a second copy of it.
 
 ### Everything earns its place
 
@@ -84,11 +84,11 @@ Text is sized for the distance it's read from: a TV across a room, a handheld at
 
 1. **Look at it.** Render the screen and look at it at full size and at a third of its size. At a third, the first thing, the selected thing and the prompts should still be clear.
 2. **Check the smallest text** against the platform's minimum, at the distance the game is played from.
-3. **Get a fresh read.** Start an agent that hasn't seen the brief, the notes or your reasoning. Give it only the rendered screen and one line on who the player is and what they were doing. Ask it to answer as that player:
+3. **Get a fresh read.** Start an agent that hasn't seen the brief, the notes or your reasoning. Give it only the rendered screen and one line on who the player is, which games like this they've played, and what they were doing. Ask it to answer as that player:
    - What is this screen for, and what would you do first?
    - What does each thing on it tell you?
    - What did you have to look at twice, couldn't work out, or would skip?
    - What could go without you missing it?
 
-   Then hold its answers against the list from before you drew and the notes. Everything the list puts on screen, and every rule the notes say the screen shows, should come back in what it says; anything it missed or misread is the screen's fault, so fix the screen. Whatever it would skip or not miss, take out. If you can't start a fresh agent, set the brief aside and do the same yourself, one thing on the screen at a time.
+   Then hold its answers against the list from before you drew and the notes. Everything the list puts on screen, and every rule the notes say the screen shows, should come back in what it says; anything it missed or misread that a player of this genre would also miss is the screen's fault, so fix the screen, often with the genre's usual word or picture rather than more words. Whatever it would skip or not miss, take out, but keep the labels that say what a number is. If you can't start a fresh agent, set the brief aside and do the same yourself, one thing on the screen at a time.
 4. **Words:** if the screen has dialogue, descriptions, hints or messages, write them with the writing-game-text skill, or the project's own guide for game text.

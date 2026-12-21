@@ -7,13 +7,13 @@ description: Use when writing, rewriting or reviewing any text a video game show
 
 ## Overview
 
-Game text says what the player needs, once, in plain words, in the voice of whoever is speaking, and stops. Text drafted by a model tends to fail in two ways: it leaves out what the player needs (vague costs, hints that have to be decoded, "something nearby" where the thing has a name), and it performs (lines built for rhythm, inflated importance, a flourish on every line). Both come from writing to sound good instead of writing to tell someone something.
+Game text says what the player needs, once, in the voice of whoever is speaking, and stops. Text drafted by a model tends to fail in two ways: it leaves out what the player needs (vague costs, hints that have to be decoded, "something nearby" where the thing has a name), and it performs (lines built for rhythm, inflated importance, a flourish on every line). Both come from writing to sound good instead of writing to tell someone something.
 
 Whether a screen needs words at all is the designing-game-ui skill's question. This one covers the words that remain.
 
 ## The one test
 
-**After reading this line, what does the player know or do that they didn't before?** If you can't say it in one plain sentence, the line isn't finished. If its job was to tell the player something (what an item does, what a button does, why a message is showing) and it doesn't, it fails, however good it sounds.
+**After reading this line, what does the player know or do that they didn't before?** If you can't say it in one sentence, the line isn't finished. If its job was to tell the player something (what an item does, what a button does, why a message is showing) and it doesn't, it fails, however good it sounds.
 
 A character's line has a job too, and it isn't always a fact. A greeting tells the player who this person is; a diary page tells them what happened and how the writer was holding up. "After this page the player knows the keeper stayed when the others fled, and that the lamp failed on the third night" is a finished job. A line that only repeats what the screen shows has no job: cut it.
 
@@ -23,21 +23,23 @@ A character's line has a job too, and it isn't always a fact. A greeting tells t
 
 **It says it once.** Not what the screen already shows, not what the line before just said, and not the same point a second way. Real text ends when the information ends.
 
-**Plain words.** "Is" and "has", not "serves as", "stands as" or "boasts"; "used", "tried", "died", not "utilized", "attempted", "passed away". Nothing stands as a testament, and nothing is pivotal, enduring or vibrant unless the player could check it.
+**No inflated words.** "Is" and "has", not "serves as", "stands as" or "boasts"; "used", "tried", "died", not "utilized", "attempted", "passed away". Nothing stands as a testament, and nothing is pivotal, enduring or vibrant unless the player could check it. This is about inflated words, not jargon: the game's own terms and the ones its genre always uses (HP, XP, Lv, cooldown, crit, respawn) are the right words, because players read them at a glance.
+
+**Labels aren't sentences.** A label, a button, a heading or a status is a name or a state, written the way games write them: "Quest complete", "Sold out", "Map updated", "HP 40", "Equip". It doesn't explain itself in a phrase ("Can now equip", "You can open this now"): the picture and where it sits do that. Only messages, help, descriptions and characters write in sentences.
 
 **No performance.** A sentence written to sound like a person, land a beat or carry rhythm gets cut. In practice that means a stack of short fragments, a line that answers its own "not X, but Y", a list of three when one thing matters, a clause tacked on to say what the first half means, a dramatic pause, an exclamation on every line, a simile in every description, and lore that inflates importance. Read the first half of any two-part sentence alone: if the second half adds no fact, delete it.
 
 **One name per thing.** Each thing on screen has one exact name, used everywhere. A slightly technical word the player already knows beats a vague one: "Respawn", not "Comes back". Keep a list of the game's names, and of the words it must never use (another game's terms, a dropped working title, design words like "aggro" or "proc" that players never see).
 
-**Each speaker sounds like themselves, and menus sound like nothing.** Labels, buttons, messages and help are plain and direct, with no jokes, cheering or character. Every other speaker gets a voice before anyone writes for them, written down in a few lines: who speaks, to whom and when; what they know and care about; how they talk; their one or two places of personality; what they never do. If no voice is written yet but the brief gives the character or the mood, draft one from it, put it in the notes as a proposal, and write to it. Never fall back to menu language for a character. A voice changes how the facts are said, not whether.
+**Each speaker sounds like themselves, and menus sound like nothing.** Labels, buttons, messages and help are short and direct, with no jokes, cheering or character. Every other speaker gets a voice before anyone writes for them, written down in a few lines: who speaks, to whom and when; what they know and care about; how they talk; their one or two places of personality; what they never do. If no voice is written yet but the brief gives the character or the mood, draft one from it, put it in the notes as a proposal, and write to it. Never fall back to menu language for a character. A voice changes how the facts are said, not whether.
 
-**Hints leave the answer to the player.** How an item or a system works is stated plainly. The way through one particular puzzle is not: a hint is the reminder that people who already knew the answer would leave each other, and names the effect, not the object.
+**Hints leave the answer to the player.** How an item or a system works is stated outright. The way through one particular puzzle is not: a hint is the reminder that people who already knew the answer would leave each other, and names the effect, not the object.
 
 **The player can be anyone.** Write "you", the character's chosen name or a neutral title, never "he" or "she" for them and never gendered address. Named characters keep their pronouns.
 
 **It fits where it goes.** A label is a few words, a message one sentence, a line of dialogue about a breath, a description one or two sentences. If the box is set, the text fits the box.
 
-**Don't solve the design in the text.** If a rule can't be explained plainly in two sentences, the problem may be the rule or the UI. Say so instead of covering it with prose.
+**Don't solve the design in the text.** If a rule can't be explained in two short sentences, the problem may be the rule or the UI. Say so instead of covering it with prose.
 
 ## Workflow
 
@@ -50,4 +52,4 @@ A character's line has a job too, and it isn't always a fact. A greeting tells t
 
 ## Reviewing someone else's text
 
-Start with the one test: say what the line fails to tell the player, if anything. Then say which principle it breaks, quote it, and give the plain version. Don't swap one flourish for another. If the text is the user's own, say what you'd change and why, and leave the change to them unless they ask.
+Start with the one test: say what the line fails to tell the player, if anything. Then say which principle it breaks, quote it, and give the fixed version. Don't swap one flourish for another. If the text is the user's own, say what you'd change and why, and leave the change to them unless they ask.
