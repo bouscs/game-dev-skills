@@ -43,6 +43,14 @@ When the drawing alone would be ambiguous, add the fewest words that settle it. 
 
 For each fact, pick the one place that shows it and take it out of the others. A lit medal says earned, so the word goes. Five hearts with two empty say how much health is left, so the count goes. The focused item's panel shows its details, so its tile doesn't.
 
+## Everything earns its place
+
+Before adding anything, say what the player loses without it. If the answer is nothing, leave it out. That goes for a panel, a stat, an icon, a border, a flourish or a mascot as much as a word.
+
+- **Empty space is fine.** A bare corner is not a slot to fill, and the space around the first thing is what makes it first.
+- **Decoration belongs to the world,** in the background and the frames. It never looks like something to select or read, and it never sits where a message or a prompt will appear.
+- **Show what this moment needs.** A stat nobody compares here, a total nobody acts on or a second way to do the same thing waits elsewhere.
+
 ## Rules go in the notes
 
 "The team needs to understand the rules" is a request for notes. Write each rule there, with the picture that carries it on screen:
@@ -81,7 +89,7 @@ These are typical of Nintendo's Switch games, and the floor matches [Xbox's guid
 
 1. List every label, verb, prompt and number on the screen in a text file, one per line. Leave out content and messages.
 2. Run `python <this skill's folder>/scripts/check_ui.py FILE`. Fix each FAIL by drawing it or moving it to the notes. If the picture alone would be ambiguous, keep the fewest words and end the line with ` # ` and the reason.
-3. Go through the list once more: for each line, what on the screen already says this? If something does, delete the line.
+3. Go through the list once more: for each line, what on the screen already says this? If something does, delete the line. Then do the same for each picture, panel and ornament: what does the player lose without it?
 4. Measure the smallest text's cap height against the floor.
 5. Look at the rendered screen at a third of its size. The first thing, the selected thing and the prompts should still be clear.
 6. If the project has its own checker or guide for game text, run the content and messages through it.
