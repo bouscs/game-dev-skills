@@ -1,0 +1,12 @@
+{
+  "name": "game-dev-skills",
+  "description": "Skills for making games: screens that look like a game and not a web app, and game text that says what the player needs in a character's own voice",
+  "version": "0.1.0",
+  "author": {
+    "name": "bouscs"
+  },
+  "homepage": "https://github.com/bouscs/game-dev-skills",
+  "repository": "https://github.com/bouscs/game-dev-skills",
+  "license": "MIT",
+  "keywords": ["gamedev", "game-ui", "ux", "hud", "menus", "game-writing", "dialogue", "skills"]
+}
