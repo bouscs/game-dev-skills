@@ -15,7 +15,7 @@ Whether a screen needs words at all is the designing-game-ui skill's question. T
 
 **After reading this line, what does the player know or do that they didn't before?** If you can't say it in one sentence, the line isn't finished. If its job was to tell the player something (what an item does, what a button does, why a message is showing) and it doesn't, it fails, however good it sounds.
 
-A character's line has a job too, and it isn't always a fact. A greeting tells the player who this person is; a diary page tells them what happened and how the writer was holding up. "After this page the player knows the keeper stayed when the others fled, and that the lamp failed on the third night" is a finished job. A line that only repeats what the screen shows has no job: cut it.
+A character's line has a job too, and it isn't always a fact. A greeting shows the player who this person is; a diary page tells them what happened and shows how the writer was holding up, without the writer saying so. "After this page the player knows the keeper stayed when the others fled, and that the lamp failed on the third night" is a finished job. A line that only repeats what the screen shows has no job: cut it.
 
 ## Principles
 
@@ -35,6 +35,16 @@ A character's line has a job too, and it isn't always a fact. A greeting tells t
 
 **Characters talk like people.** Drafted dialogue tends to fail in one of two ways: a row of short, flat sentences, each trying to sound cool or wise ("Rain again. Roof leaks. Your call."), or clauses chained together with commas. Write speech the way a good novelist does, in correct, well-punctuated sentences of different lengths: joined with "and", "but" or "so" where the thought carries on, and ended where it doesn't. Never join two sentences with only a comma. Let the punctuation carry the feeling: a question mark when they want an answer, an exclamation mark when they're glad, scared or cross, a full stop when they've made up their mind. "It's raining again, and the roof's leaking right over the bar. Any chance you could take a look?" How long the sentences run is part of each voice: a nervous talker goes on, a tired one says less, and both still speak in proper sentences. Read the line aloud as that person would say it to someone they know; if it sounds like a caption, a trailer or a breathless run-on, rewrite it.
 
+**Characters show; they don't tell.** What the player needs to know is told outright: the cost, the place, the rule. Everything about the character and the moment is shown: what they feel, what they're like, how much the moment matters. A character never names their own trait or feeling, and never repeats the words of their brief ("I'm not used to asking for help", "I was so worried"). It shows in what they notice, what they ask, what they do next and what they leave out: a parent who was worried says "Your dinner's been in the oven since six."
+
+Drafted lines often tell anyway, with an extra part whose only job is to make the moment matter more:
+- a tag that makes the first half sound bigger ("…, and I did it alone");
+- the character spelling out what the moment means ("Now the town can sleep again");
+- a borrowed legacy ("My mother never missed a harvest");
+- hardships stacked up before the point.
+
+Ask of each part: would this person say it, to this listener, right now? If it's there to tell the player what to feel or how much the moment matters, cut it and let the situation and the character's behaviour carry that. When pride or vanity is part of the voice, the character boasts once, about something specific to them, not with the stock version. The same goes for notes, diaries and lore: the writer's state shows in what they chose to write down, not in them naming it.
+
 **Hints leave the answer to the player.** How an item or a system works is stated outright. The way through one particular puzzle is not: a hint is the reminder that people who already knew the answer would leave each other, and names the effect, not the object.
 
 **The player can be anyone.** Write "you", the character's chosen name or a neutral title, never "he" or "she" for them and never gendered address. Named characters keep their pronouns.
@@ -48,7 +58,7 @@ A character's line has a job too, and it isn't always a fact. A greeting tells t
 1. **Write the job down** for each piece of text: "after this the player knows ___ and will ___". Get the facts from the game's data and design notes, never from memory.
 2. **Pick the speaker and the kind**, and read the game's written voices, names and approved lines if it keeps them.
 3. **Write from the facts, not from an old draft.** Editing a patterned line keeps its pattern.
-4. **Get a fresh read.** Start an agent that hasn't seen the brief or the design notes. Give it the text where the player meets it (on the screen if there is one) and one line on who the player is and what they were doing. Ask it, for each piece: what does this tell you, and what will you do next? What did you have to read twice? What reads as filler or as written to sound good? Where is a speaker out of voice? Then hold its answers against the jobs from step 1. A job it didn't get back is a line to rewrite; a line it calls filler goes. If you can't start a fresh agent, set the brief aside and read it yourself as that player, one line at a time.
+4. **Get a fresh read.** Start an agent that hasn't seen the brief or the design notes. Give it the text where the player meets it (on the screen if there is one) and one line on who the player is and what they were doing. Ask it, for each piece: what does this tell you, and what will you do next? What did you have to read twice? What reads as filler or as written to sound good? Where is a speaker out of voice? Where does a character tell you what they feel, what they're like or how much the moment matters, instead of showing it? Then hold its answers against the jobs from step 1. A job it didn't get back is a line to rewrite; a line it calls filler goes. If you can't start a fresh agent, set the brief aside and read it yourself as that player, one line at a time.
 5. **Look at it in place,** at its real size, to see that it fits and says what the screen shows.
 6. **Keep the record in step.** When a name, a number or an approved line changes, change it everywhere it's quoted.
 
