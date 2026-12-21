@@ -36,7 +36,7 @@ Decide what the screen is for and what it must show before deciding how it looks
    - **one press away;**
    - **not on this screen.**
 
-   The top of the list is the first thing the player sees. If the request names something and you put it one press away or off this screen, say so when you hand the screen over, not only in the notes.
+   The top of the list is the first thing the player sees. Anything the request names starts on screen; move it only for a reason you can say, and say it when you hand the screen over, not only in the notes.
 3. **The flow.** Say how the player gets here, what they can do here, where each action leads, and the way back. With a controller, also say where focus starts, how it moves, and what Back does.
 
 If the user wanted to go over these, show them the brief, the list and the flow, and wait. A change here costs a sentence; after drawing, it costs a redraw.
@@ -51,7 +51,7 @@ If the user wanted to go over these, show them the brief, the list and the flow,
 
 Text on a game screen is content (dialogue, a sign, lore), a name, a verb on a button, a state ("Quest complete", "Sold out"), a prompt (a glyph and a verb), a number with its label ("HP 40", "×3"), or a message: one sentence on what just happened or why not, in the one place messages appear, when the player acts. Only content and messages are sentences. Everything else is written the way games of this genre write it, so players read it at a glance.
 
-Everything else is drawn: who and what as a face or the thing itself, how much is left as pips or slots, locked as a padlock beside what opens it, refused as the icon struck through or greyed, what goes with what as the same frame on both. When the drawing alone would be ambiguous, add the fewest words that settle it. State never rests on colour alone; pair it with a shape.
+Everything else is drawn: who and what, how much is left, what's locked and what opens it, what's refused, what goes with what. A drawing has to read one way only: if a row of icons could mean used or left, or a symbol could be two things, it isn't done. When the drawing alone would be ambiguous, add the fewest words that settle it. State never rests on colour alone; pair it with a shape.
 
 ### Each fact once
 
@@ -78,7 +78,7 @@ Text is sized for the distance it's read from: a TV across a room, a handheld at
 - **Few, big things,** with one clear first.
 - **Loud focus:** from across the room, anyone can point at the selected thing.
 - **Prompts together,** in one place, for the device in use, and only the ones that do something here.
-- **Made of the game's world:** panels, frames and icons come from its art direction. A cheerful game can use solid colour and thick outlines, a grim one leather, iron and candlelight. Panels are solid enough to read over, and nothing looks like a dashboard of hairline cards.
+- **Made of the game's world:** panels, frames and icons come from its art direction. They come from this game's setting and art, not from a generic game look. Panels are solid enough to read over, and nothing looks like a dashboard of hairline cards.
 
 ## Before you show it
 
