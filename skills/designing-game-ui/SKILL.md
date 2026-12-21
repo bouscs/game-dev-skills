@@ -36,7 +36,7 @@ Decide what the screen is for and what it must show before deciding how it looks
    - **one press away;**
    - **not on this screen.**
 
-   The top of the list is the first thing the player sees.
+   The top of the list is the first thing the player sees. If the request names something and you put it one press away or off this screen, say so when you hand the screen over, not only in the notes.
 3. **The flow.** Say how the player gets here, what they can do here, where each action leads, and the way back. With a controller, also say where focus starts, how it moves, and what Back does.
 
 If the user wanted to go over these, show them the brief, the list and the flow, and wait. A change here costs a sentence; after drawing, it costs a redraw.
