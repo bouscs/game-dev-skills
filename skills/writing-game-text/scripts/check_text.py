@@ -118,6 +118,9 @@ SHAPE_RULES: list[Rule] = [
 
 CLARITY_RULES: list[Rule] = [
     (re.compile(r"\b(?:pricey|cheap|expensive|costs? extra)\b", re.IGNORECASE), "a cost without the number [p2]"),
+    (re.compile(r"\b(?:a few|some|several|a handful of|a bit of|a little|a lot of|lots of|plenty of)\s+"
+                r"(?:coins?|gold|silver|gems?|money|cash|credits?)\b", re.IGNORECASE),
+     "a cost without the number [p2]"),
     (re.compile(r"\b(?:sometimes|somehow|a while|things|stuff)\b", re.IGNORECASE), "vague amount, time or thing [p3]"),
 ]
 
