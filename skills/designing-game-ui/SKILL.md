@@ -35,32 +35,21 @@ Before adding anything, say what the player loses without it. If the answer is n
 
 "The team needs to understand the rules" is a request for notes beside the mockup: each rule, and the picture that carries it on screen. In the game, a player learns a rule by meeting it, from a message when they try, or from help they choose to open. A rule with no picture and no message is a gap in the design: say so in the notes.
 
-### Readable from a couch
+### Readable from where the player sits
 
-Cap height is the height of a capital letter; font size is about cap height / 0.7, but check your font.
-
-| Role | Cap, share of screen height | Cap at 1080p |
-|---|---|---|
-| Title | 3.3% | 36 |
-| Dialogue | 2.8% | 30 |
-| Names, labels, buttons | 2.6% | 28 |
-| Prompt label, beside a 40 px glyph | 2.4% | 26 |
-| Small text | 2.0% | 22 |
-| **Floor: nothing smaller** | 1.85% | 20 |
-
-These are typical of Nintendo's Switch games, and the floor matches [Xbox's guideline for consoles](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/101). A game played only at a desk can go down to about 14 at 1080p. When text doesn't fit, cut words or things, then split the screen; the size stays.
+Text is sized for the distance it's read from: a TV across a room, a handheld at arm's length, a monitor on a desk. The platform's own minimum text size is the floor (for example, [Xbox's accessibility guideline](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/101)), and the project's type sizes, if it has them, come first. A screen sized on a desk monitor is too small on a TV. When text doesn't fit, cut words or things, or split the screen; the size stays.
 
 ### It feels like a game
 
-- **Few, big things,** 4 to 12 to look at, with one clear first.
+- **Few, big things,** with one clear first.
 - **Loud focus:** from across the room, anyone can point at the selected thing.
-- **Prompts together,** two to four in one corner, for the device in use.
+- **Prompts together,** in one place, for the device in use, and only the ones that do something here.
 - **Made of the game's world:** panels, frames and icons come from its art direction. A cheerful game can use solid colour and thick outlines, a grim one leather, iron and candlelight. Panels are solid enough to read over, and nothing looks like a dashboard of hairline cards.
 
 ## Before you show it
 
 1. **Look at it.** Render the screen and look at it at full size and at a third of its size. At a third, the first thing, the selected thing and the prompts should still be clear.
-2. **Measure the smallest text** against the floor.
+2. **Check the smallest text** against the platform's minimum, at the distance the game is played from.
 3. **Get a fresh read.** Start an agent that hasn't seen the brief, the notes or your reasoning. Give it only the rendered screen and one line on who the player is and what they were doing. Ask it to answer as that player:
    - What is this screen for, and what would you do first?
    - What does each thing on it tell you?
