@@ -9,7 +9,7 @@
     {
       "name": "game-dev-skills",
       "description": "Skills for making games: screens that look like a game and not a web app, and game text that says what the player needs in a character's own voice",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "source": "./",
       "author": {
         "name": "bouscs"
