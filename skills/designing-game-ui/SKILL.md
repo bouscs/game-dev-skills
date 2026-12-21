@@ -11,6 +11,40 @@ A game screen shows each fact once, in the picture if the picture can carry it, 
 
 The project's own UI theme, art direction and type sizes win over anything here about looks. Read them first.
 
+## Before you draw
+
+Decide what the screen is for and what it must show before deciding how it looks. Nothing gets drawn until the list in step 2 exists.
+
+**At the start, offer the user two choices in one short question:** whether to go over the brief and the list with them before you draw, and whether they want the full pass below as well. If they say no, or no one is there to ask (for example, you are running as a subagent), go straight through and write your guesses in the notes.
+
+1. **The brief, in a few lines:**
+   - The game and its genre.
+   - The pace: is the player under pressure on this screen, or at rest?
+   - The platform, the input device, and where the player sits.
+   - How much the player already knows.
+   - The decision or job this screen exists for.
+
+   Take what you can from the project and the request; mark anything you guessed.
+2. **What the screen must show.** List every piece of information the screen could carry, before choosing how to show any of it. For each one, write:
+   - what the player does with it here;
+   - how often they need it;
+   - how precise it must be: a bar may be enough where an exact number isn't needed.
+
+   Then rank the list and put each item in one of four places:
+   - **always on screen;**
+   - **shown when it matters;**
+   - **one press away;**
+   - **not on this screen.**
+
+   The top of the list is the first thing the player sees.
+3. **The flow.** Say how the player gets here, what they can do here, where each action leads, and the way back. With a controller, also say where focus starts, how it moves, and what Back does.
+
+If the user wanted to go over these, show them the brief, the list and the flow, and wait. A change here costs a sentence; after drawing, it costs a redraw.
+
+**The full pass, if the user asked for it:**
+- **States:** draw or describe the screen empty, locked, disabled, full or overflowing, and asking for confirmation. Include the longest string a translation is likely to produce, and the right-to-left layout if the game ships in such a language.
+- **Risks:** the mockup is a guess about players until players see it. List its riskiest assumptions, such as "players will read this icon as a trap", and the cheapest test for each: a quick comprehension check with people who don't know the game, or a timed in-engine greybox.
+
 ## Principles
 
 ### Picture first, then the fewest words
@@ -56,5 +90,5 @@ Text is sized for the distance it's read from: a TV across a room, a handheld at
    - What did you have to look at twice, couldn't work out, or would skip?
    - What could go without you missing it?
 
-   Then hold its answers against the notes. Every rule the notes say the screen shows should come back in what it says; anything it missed or misread is the screen's fault, so fix the screen. Whatever it would skip or not miss, take out. If you can't start a fresh agent, set the brief aside and do the same yourself, one thing on the screen at a time.
+   Then hold its answers against the list from before you drew and the notes. Everything the list puts on screen, and every rule the notes say the screen shows, should come back in what it says; anything it missed or misread is the screen's fault, so fix the screen. Whatever it would skip or not miss, take out. If you can't start a fresh agent, set the brief aside and do the same yourself, one thing on the screen at a time.
 4. **Words:** if the screen has dialogue, descriptions, hints or messages, write them with the writing-game-text skill, or the project's own guide for game text.
