@@ -49,7 +49,7 @@ If the user wanted to go over these, show them the brief, the list and the flow,
 
 ### Picture first, then the fewest words
 
-Text on a game screen is content (dialogue, a sign, lore), a name, a verb on a button, a state ("Quest complete", "Sold out"), a prompt (a glyph and a verb), a number with its label ("HP 40", "×3"), or a message: one sentence on what just happened or why not, in the one place messages appear, when the player acts. Only content and messages are sentences. Everything else is written the way games of this genre write it, so players read it at a glance.
+Text on a game screen is content (dialogue, a sign, lore), a name, a verb on a button, a state ("Quest complete", "Sold out"), a prompt (a glyph and a verb), a number with its label ("HP 40", "×3"), or a message: one sentence on what just happened or why not, in the one place messages appear, when the player acts. Only content and messages are sentences. Everything else is written the way games of this genre write it, so players read it at a glance. Each piece is its own element, with its own place, size and weight: a name, a class and a level are three things laid out on the card, not one string glued together with dots, bars or slashes ("Iron Sword · Rare · 12 dmg"). Games don't join different facts into one label.
 
 Everything else is drawn: who and what, how much is left, what's locked and what opens it, what's refused, what goes with what. A drawing has to read one way only: if a row of icons could mean used or left, or a symbol could be two things, it isn't done. When the drawing alone would be ambiguous, add the fewest words that settle it. State never rests on colour alone; pair it with a shape.
 
