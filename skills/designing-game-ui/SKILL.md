@@ -9,13 +9,13 @@ description: Use when designing, mocking up, building or reviewing a video game'
 
 A game screen shows each fact once, in the picture if the picture can carry it, with nothing on it that doesn't help the player right now, at a size that reads from a couch. How the screen works is explained beside it, in its notes, and the screen itself looks the way the player will see it.
 
-The project's own UI theme, art direction and type sizes win over anything here about looks. Read them first.
+The project's own design philosophy, design system, UI theme, art direction and type sizes win over anything here about looks. Read them first.
 
 ## Before you draw
 
 Decide what the screen is for and what it must show before deciding how it looks. Nothing gets drawn until the list in step 2 exists.
 
-**At the start, offer the user two choices in one short question:** whether to go over the brief and the list with them before you draw, and whether they want the full pass below as well. If they say no, or no one is there to ask (for example, you are running as a subagent), go straight through and write your guesses in the notes.
+**At the start, ask the user one short question:** whether to go over the brief and the list with them before you draw, whether they want the full pass below as well, and whether they have any ideas or preferences for the screen. If they say no, or no one is there to ask (for example, you are running as a subagent), go straight through and write your guesses in the notes.
 
 1. **The brief, in a few lines:**
    - The game and its genre.
@@ -25,7 +25,7 @@ Decide what the screen is for and what it must show before deciding how it looks
    - The decision or job this screen exists for.
 
    Take what you can from the project and the request; mark anything you guessed.
-2. **What the screen must show.** List every piece of information the screen could carry, before choosing how to show any of it. For each one, write:
+2. **What the screen must show.** List every piece of information the screen could carry, before choosing how to show any of it. Write this list before you draw anything, the first sketch included: the list decides the layout, and a list written after a drawing only describes it. For each one, write:
    - what the player does with it here;
    - how often they need it;
    - how precise it must be: a bar may be enough where an exact number isn't needed.
